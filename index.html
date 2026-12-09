@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rhythm of Happiness 2026 – Annual Concert Invitation</title>
+<meta name="claude:search" content="Animated invitation for a Montessori's 22nd annual children's concert, Rhythm of Happiness 2026. A colourful cover with floating music notes opens to the invitation details and then the full concert agenda with opening ceremony and cultural performances. Looks like a playful kids' party e-card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&display=swap">
+<style>
+:root{--bg1:#ffe9a8;--bg2:#ffb3c7;--bg3:#a7d8ff;--ink:#3b2a5a;--card:#ffffffee;--pink:#ff5d8f;--blue:#3fa7ff;--green:#3ecf8e;--yellow:#ffc533;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#3a2d6b;--bg2:#6b2e5e;--bg3:#234a7a;--ink:#fff4dc;--card:#2a2050ee}}
+:root[data-theme="dark"]{--bg1:#3a2d6b;--bg2:#6b2e5e;--bg3:#234a7a;--ink:#fff4dc;--card:#2a2050ee}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;height:100%;font-family:'Fredoka','Noto Sans Sinhala',system-ui,'Segoe UI',sans-serif;color:var(--ink);background:linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));background-size:300% 300%;animation:bg 14s ease infinite;overflow:hidden}
+@keyframes bg{50%{background-position:100% 100%}}
+.notes{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.notes span{position:absolute;bottom:-60px;font-size:2rem;opacity:.8;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(40deg)}}
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;opacity:0;visibility:hidden;transform:scale(.92);transition:.6s;overflow-y:auto;cursor:pointer}
+.screen.on{opacity:1;visibility:visible;transform:none}
+h1{margin:0;font-size:clamp(2.4rem,9vw,5rem);line-height:1.05}
+h1 b{display:inline-block;animation:bounce 1.6s ease-in-out infinite}
+h1 b:nth-child(3n){color:var(--pink)}h1 b:nth-child(3n+1){color:var(--blue)}h1 b:nth-child(3n+2){color:#e89b00}
+@keyframes bounce{50%{transform:translateY(-14px) rotate(-4deg)}}
+.year{font-size:clamp(2rem,8vw,4rem);font-weight:700;margin:6px 0;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.sub{font-size:1.2rem;margin:8px 0 28px}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:99px;padding:14px 32px;font:600 1.15rem 'Fredoka',sans-serif;cursor:pointer;box-shadow:0 8px 0 #c93a69;animation:wob 1.8s infinite}
+@keyframes wob{50%{transform:scale(1.08) rotate(-2deg)}}
+.hero{font-size:4rem;animation:bounce 1.4s infinite}
+.card{background:var(--card);border-radius:32px;padding:28px 24px;max-width:460px;width:100%;box-shadow:0 14px 40px #0003;border:4px dashed var(--yellow);animation:pop .8s both}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg);opacity:0}}
+.card h2{margin:0 0 4px;font-size:2rem;color:var(--pink)}
+.row{display:flex;gap:14px;align-items:center;text-align:left;margin:14px 0;padding:12px 14px;border-radius:20px;background:#ffc53322;animation:slide .6s both}
+.row:nth-of-type(2){animation-delay:.3s}.row:nth-of-type(3){animation-delay:.5s}.row:nth-of-type(4){animation-delay:.7s}
+@keyframes slide{from{transform:translateX(-30px);opacity:0}}
+.row i{font-style:normal;font-size:2rem}.row small{display:block;opacity:.7}.row strong{font-size:1.2rem}
+.lnk{display:inline-block;margin-top:6px;background:var(--blue);color:#fff;text-decoration:none;border-radius:99px;padding:6px 16px;font-weight:600;font-size:.95rem}
+.row:nth-of-type(5){animation-delay:.9s}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid2 .row{flex-direction:column;text-align:center;gap:2px;margin:14px 0 0}
+.acts{display:grid;gap:12px;margin-top:18px}
+.ab{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:10px 16px;border-radius:99px;color:#fff;text-decoration:none;font-weight:600;font-size:1.1rem;box-shadow:0 5px 0 #0003}.ab span{font-size:1.5rem}
+.ab.map{background:var(--blue)}.ab.call{background:var(--green);color:#0f3a26}
+.more{display:block;margin-top:12px;opacity:.75;font-size:.9rem}
+.screen{justify-content:safe center}
+.grid2 .row strong{font-size:1.05rem}
+@media (max-width:400px){.card{padding:20px 14px;border-width:3px}.card h2{font-size:1.7rem}.row{padding:10px 12px}}
+.tap{margin-top:18px;opacity:.75;animation:pulse 2s infinite}
+.agenda{max-width:480px;width:100%;text-align:left}
+.agenda h2{text-align:center;font-size:2.2rem;margin:0}
+.draft{text-align:center;margin:4px 0 18px;font-size:.95rem;background:var(--yellow);color:#3b2a5a;border-radius:99px;padding:4px 14px;display:inline-block}
+.tl{border-left:5px dotted var(--pink);margin-left:14px;padding-left:22px}
+.it{position:relative;background:var(--card);border-radius:20px;padding:12px 16px;margin-bottom:14px;animation:slide .6s both;box-shadow:0 4px 14px #0002}
+.it::before{content:attr(data-e);position:absolute;left:-46px;top:8px;font-size:1.5rem;background:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+.it small{opacity:.7}
+.back{background:var(--blue);box-shadow:0 6px 0 #1f7ccc;animation:none;margin-top:10px}
+.agenda{cursor:default;padding-bottom:20px}
+.when{text-align:center;font-weight:600;margin:6px 0 16px}
+.sec{background:var(--card);border-radius:24px;padding:14px 16px;margin-bottom:16px;box-shadow:0 6px 18px #0002;animation:slide .6s both}
+.sec h3{margin:0 0 6px;color:var(--pink);font-size:1.3rem}
+.li{display:flex;gap:10px;align-items:center;padding:9px 0}
+.li+.li{border-top:1px dashed #8886}
+.no{flex:none;width:32px;height:32px;border-radius:50%;background:var(--yellow);color:#3b2a5a;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+.ti{flex:1;font-weight:600;line-height:1.25;font-size:1rem}
+.cs{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.ch{font-size:.72rem;font-weight:700;border-radius:99px;padding:3px 9px;color:#fff;white-space:nowrap}
+.ch.u{background:var(--pink)}.ch.l{background:var(--blue)}.ch.h{background:var(--yellow);color:#3b2a5a}
+</style>
+</head>
+<body>
+<div class="notes" id="notes"></div>
+
+<section class="screen on" id="s1">
+  <div class="hero">🎶</div>
+  <h1 id="title">Rhythm of Happiness</h1>
+  <div class="year">2026</div>
+  <p class="sub">Our 22nd Annual Concert 🌈</p>
+  <button class="btn">Tap to open your invitation 💌</button>
+</section>
+
+<section class="screen" id="s2">
+  <div class="card">
+    <div class="hero" style="font-size:3rem">🎈🎤🎈</div>
+    <p style="margin:0">You are warmly invited to</p>
+    <h2>Rhythm of Happiness 2026</h2>
+    <p style="margin:0 0 6px">our <b>22nd Annual Concert</b></p>
+    <div class="grid2"><div class="row"><i>📅</i><div><small>Date</small><strong>23rd Dec 2026</strong></div></div>
+    <div class="row"><i>⏰</i><div><small>Time</small><strong>8:00 AM</strong></div></div></div>
+    <div class="row"><i>📍</i><div><small>Venue</small><strong>Kesbawa Urban Council Hall, Piliyandala</strong></div></div>
+    <div class="acts"><a class="ab map" target="_blank" rel="noopener" onclick="event.stopPropagation()" href="https://www.google.com/maps/search/?api=1&query=Kesbawa+Urban+Council+Hall+Piliyandala"><span>🗺️</span>View Location Map</a><a class="ab call" onclick="event.stopPropagation()" href="tel:0717000316"><span>📞</span>Call 071 700 0316</a></div>
+    <small class="more">For more details, contact us</small>
+    <div class="tap">Tap anywhere to see the agenda 🎵</div>
+  </div>
+</section>
+
+<section class="screen" id="s3">
+  <div class="agenda" onclick="event.stopPropagation()">
+    <h2>🎼 Concert Agenda</h2>
+    <div class="when">📅 23rd December 2026 · ⏰ 8:00 AM</div>
+    <div id="ag"></div>
+    <div style="text-align:center"><button class="btn back" id="back">⬅ Back to invitation</button></div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var t=document.getElementById('title');
+  t.innerHTML=t.textContent.split('').map(function(c,i){return c===' '?' ':'<b style="animation-delay:'+(i*0.08)+'s">'+c+'</b>'}).join('');
+  var n=document.getElementById('notes'),e=['♪','♫','🎵','⭐','🎈','✨','🎶'];
+  for(var i=0;i<22;i++){var s=document.createElement('span');s.textContent=e[i%e.length];
+    s.style.left=(Math.random()*100)+'%';s.style.animationDuration=(7+Math.random()*9)+'s';s.style.animationDelay=(-Math.random()*12)+'s';s.style.fontSize=(1.2+Math.random()*2)+'rem';n.appendChild(s);}
+  var ag=document.getElementById('ag'),d=0,HW=['H/W','H','H','H','H/W','H','H','W','H','','H','W','H/W','H','W','H','W','H','W','H'];
+  function sec(t,items,num){var h='<div class="sec" style="animation-delay:'+(d++*0.15)+'s"><h3>'+t+'</h3>';
+    items.forEach(function(x,i){var c='';(x[2]||'').split('').forEach(function(k){c+=k==='U'?'<span class="ch u">UKG</span>':'<span class="ch l">LKG</span>'});if(num&&HW[i])c+='<span class="ch h">'+HW[i]+'</span>';
+      h+='<div class="li"><span class="no">'+(num?i+1:x[0])+'</span><span class="ti">'+x[1]+'</span><span class="cs">'+c+'</span></div>'});
+    ag.insertAdjacentHTML('beforeend',h+'</div>')}
+  sec('🌟 Opening Ceremony',[['🤝','Welcoming the Chief Guest'],['🪔','Lighting the Traditional Oil Lamp'],['🕊️','Paying Tribute to our Heroes'],['🎶','School Anthem'],['🎙️','Welcome Speech by the Principal'],['🗣️','Welcome Speech by the Students (Sinhala, English, Tamil)']]);
+  sec('💃 Cultural Performances',[['','පුජා නැටුම','U'],['','මගේ සුදු බෝනික්කා','L'],['','උඩරට නැටුම','U'],['','ඈත අහසේ පාවෙලා','UL'],['','දුනු කෙයියා මලක් වගේ','U'],['','රාවණා','U'],['','උඩවැඩියා මලේ','UL'],['','වෙරළේ මුහුදු වැල්ලේ','UL'],['','Couple Dance (Lambada)','L'],['','Past Pupils Dance',''],['','තරැ ඇවිදින් ආකාසේ','LU'],['','Boom Boom Dance','LU'],['','Teacher’s Dance',''],['','Chair Team Dance (Shape of You)','U'],['','Couple Dance (Holi Holiday)','LU'],['','Waka Waka Dance','L'],['','බුරැ බුරැ නැටුම','LU'],['','Couple Dance (Rivers of Babylon)','U'],['','කාවඩි නැටුම','UL'],['','Parents’ Dance','']],true);
+  sec('🎉 Closing',[['🙏','Vote of Thanks by the Director'],['🇱🇰','National Anthem']]);
+  var S=[1,2,3].map(function(i){return document.getElementById('s'+i)});
+  function go(i){S.forEach(function(s,k){s.classList.toggle('on',k===i)});S[i].scrollTop=0;}
+  S[0].addEventListener('click',function(){go(1)});
+  S[1].addEventListener('click',function(){go(2)});
+  document.getElementById('back').addEventListener('click',function(){go(1)});
+})();
+</script>
+</body>
+</html>
